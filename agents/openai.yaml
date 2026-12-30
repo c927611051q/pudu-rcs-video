@@ -1,0 +1,4 @@
+interface:
+  display_name: "PUDU RCS 产品动画"
+  short_description: "延续普渡 RCS 成片风格，制作仓库调度、网页动效并核对中英文交付"
+  default_prompt: "使用 $pudu-rcs-video 按现有 RCS 成片风格制作或修改指定镜头，核对动作、界面与口播后交付。"
